@@ -1,0 +1,8 @@
+add todo delete trash
+add todo Clean repository
+add in-progress write cli
+add done complite biginner level
+list
+update 1 Clean my gitHub
+list todo
+exit
